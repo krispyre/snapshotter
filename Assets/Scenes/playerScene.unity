@@ -268,8 +268,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 961739749}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.008592798, y: 9.168523e-10, z: -7.878618e-12, w: 0.9999631}
-  m_LocalPosition: {x: -14.000001, y: 13.639999, z: -55.4}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -13.979193, y: 9.903242, z: -90.87}
   m_LocalScale: {x: 1, y: 0.3333, z: 1.8887}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -875,11 +875,11 @@ PrefabInstance:
       objectReference: {fileID: 702422862}
     - target: {fileID: 5170329637143758626, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: TargetOffset.x
-      value: -2.301985
+      value: 1.965443
       objectReference: {fileID: 0}
     - target: {fileID: 5170329637143758626, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: TargetOffset.y
-      value: -0.8112058
+      value: 0.08349323
       objectReference: {fileID: 0}
     - target: {fileID: 5379388090124222888, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_AnchorMax.y
@@ -927,19 +927,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.96916604
+      value: 0.9997708
       objectReference: {fileID: 0}
     - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.111444026
+      value: 0.00381921
       objectReference: {fileID: 0}
     - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.21832836
+      value: 0.021065207
       objectReference: {fileID: 0}
     - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.025105497
+      value: -0.00008047089
+      objectReference: {fileID: 0}
+    - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -45.973
+      objectReference: {fileID: 0}
+    - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5829103746501928374, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: gameStates
