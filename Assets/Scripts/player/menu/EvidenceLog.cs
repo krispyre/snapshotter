@@ -10,7 +10,7 @@ public class EvidenceLog : MonoBehaviour
     void OnEnable()
     {
         // Unity looks inside any "Resources" folder for the subfolder "collectibles"
-        allEvidences = Resources.LoadAll<EvidenceData>("evidences");
+        allEvidences = Resources.LoadAll<EvidenceData>("evidences_new");
 
         Debug.Log($"[Resources] Loaded {allEvidences.Length} collectibles!");
 

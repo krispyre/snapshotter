@@ -875,11 +875,11 @@ PrefabInstance:
       objectReference: {fileID: 702422862}
     - target: {fileID: 5170329637143758626, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: TargetOffset.x
-      value: -2.301985
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5170329637143758626, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: TargetOffset.y
-      value: -0.8112058
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5379388090124222888, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_AnchorMax.y
@@ -923,28 +923,40 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -4.84332
+      value: -46.61332
       objectReference: {fileID: 0}
     - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.96916604
+      value: 0.9999892
       objectReference: {fileID: 0}
     - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.111444026
+      value: 0.0046460964
       objectReference: {fileID: 0}
     - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.21832836
+      value: 0.000000029802004
       objectReference: {fileID: 0}
     - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.025105497
+      value: -1.3846448e-10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -45.973
+      objectReference: {fileID: 0}
+    - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5829103746501928374, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: gameStates
       value: 
       objectReference: {fileID: 11400000, guid: f35c3eb324144f648a17839dd4f7a539, type: 2}
+    - target: {fileID: 5929301098332698517, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
+      propertyPath: FollowOffset.z
+      value: -46.62
+      objectReference: {fileID: 0}
     - target: {fileID: 6158424149141243591, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1

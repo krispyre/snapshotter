@@ -29,4 +29,6 @@ public class PlayerMvmtParams : ScriptableObject
     public float terminalWallSlideSpeed = 5f;
     public float wallJumpKickSpeed = 5f;
     public int wallJumpLock = 2;//frame count
+    [Header("hitbox")]
+    public int iframeTime = 5;
 }
