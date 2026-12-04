@@ -21,15 +21,17 @@ MonoBehaviour:
   maxRecordWalkSpeed: 1.5
   maxAirSpeed: 2.5
   jumpHeight: 0.7
-  jumpGravity: 20
+  jumpGravity: 30
   fallGravity: 15
   jumpBufferTime: 6
   coyoteTime: 6
   apexGravityMult: 0.22
   apexThreshold: 0.5
   terminalFallSpeed: 10
+  wallCheckBoxcastSize: {x: 0.01, y: 0.01, z: 0.01}
   wallSlideGravity: 2
   wallSlideEnterDampMult: 0.2
   terminalWallSlideSpeed: 5
   wallJumpKickSpeed: 4.5
   wallJumpLock: 5
+  iframeTime: 5
