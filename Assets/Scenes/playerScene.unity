@@ -875,11 +875,11 @@ PrefabInstance:
       objectReference: {fileID: 702422862}
     - target: {fileID: 5170329637143758626, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: TargetOffset.x
-      value: 2.398777
+      value: 3.165133
       objectReference: {fileID: 0}
     - target: {fileID: 5170329637143758626, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: TargetOffset.y
-      value: 0.4518363
+      value: -0.6395259
       objectReference: {fileID: 0}
     - target: {fileID: 5379388090124222888, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_AnchorMax.y
@@ -923,23 +923,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -4.84332
+      value: -46.61332
       objectReference: {fileID: 0}
     - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.9737441
+      value: 0.999359
       objectReference: {fileID: 0}
     - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.0010650487
+      value: 0.011542392
       objectReference: {fileID: 0}
     - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.22764286
+      value: 0.03388533
       objectReference: {fileID: 0}
     - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.00024898813
+      value: -0.00039136858
       objectReference: {fileID: 0}
     - target: {fileID: 5662880994368523726, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -953,6 +953,10 @@ PrefabInstance:
       propertyPath: gameStates
       value: 
       objectReference: {fileID: 11400000, guid: f35c3eb324144f648a17839dd4f7a539, type: 2}
+    - target: {fileID: 5929301098332698517, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
+      propertyPath: FollowOffset.z
+      value: -46.62
+      objectReference: {fileID: 0}
     - target: {fileID: 6158424149141243591, guid: e560835b264de7548830b9f82d2e59b4, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
