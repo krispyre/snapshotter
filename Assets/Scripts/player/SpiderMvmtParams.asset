@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: SpiderMvmtParams
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMvmtParams
   walkAccel: 10
-  walkDecel: 12
+  walkDecel: 6.8
   airAccel: 31.8
-  airDecel: 12
+  airDecel: 37
   maxWalkSpeed: 2
   runSpeedMult: 1.5
   maxRecordWalkSpeed: 1.5
@@ -34,4 +34,3 @@ MonoBehaviour:
   terminalWallSlideSpeed: 5
   wallJumpKickSpeed: 4.5
   wallJumpLock: 5
-  iframeTime: 5
