@@ -103,8 +103,9 @@ public class StealthPoints : MonoBehaviour
         if (thresholds == null) return;
         if (Keyboard.current != null && Keyboard.current.fKey.isPressed)
         {
-            Debug.Log("deduct debug");
-            DeductStealthPoints(10f);
+            Debug.Log("add stealth debug");
+            curMax = 100f;
+            stealthPoints = 50f;
         }
 
         if (danger <= 0)
