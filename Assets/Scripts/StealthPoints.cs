@@ -7,7 +7,7 @@ public class StealthPoints : MonoBehaviour
 {
     public float initMax = 100f;
     [SerializeField] private float curMax = 100f;
-    [SerializeField] private float recoverRate = 0.5f;
+    [SerializeField] private float recoverRate = 2f;
     public float[] thresholds;
     [SerializeField, ReadOnlyInspector] private int danger;
     [SerializeField, ReadOnlyInspector] private float _stealthPoints = 100f;
@@ -105,7 +105,7 @@ public class StealthPoints : MonoBehaviour
         {
             Debug.Log("add stealth debug");
             curMax = 100f;
-            stealthPoints = 50f;
+            stealthPoints = 100f;
         }
 
         if (danger <= 0)

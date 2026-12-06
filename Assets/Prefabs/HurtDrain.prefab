@@ -369,5 +369,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d34d2514a9e7be64f835bc9a4e89078a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  hurtRate: 20
   playerInside: 0
