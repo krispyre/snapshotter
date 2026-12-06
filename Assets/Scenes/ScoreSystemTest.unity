@@ -159,7 +159,7 @@ Transform:
   m_GameObject: {fileID: 36036091}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.2368, y: 3.91558, z: 0.40573}
+  m_LocalPosition: {x: -44.686802, y: 3.91558, z: 0.40573}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -643,7 +643,7 @@ Transform:
   m_GameObject: {fileID: 203844586}
   serializedVersion: 2
   m_LocalRotation: {x: 0.457207, y: -0.16336206, z: 0.36984673, w: 0.7921414}
-  m_LocalPosition: {x: -2.75, y: 7.5, z: -0.5}
+  m_LocalPosition: {x: -38.2, y: 7.5, z: -0.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -661,6 +661,7 @@ GameObject:
   - component: {fileID: 242360741}
   - component: {fileID: 242360740}
   - component: {fileID: 242360739}
+  - component: {fileID: 242360743}
   m_Layer: 0
   m_Name: NPC
   m_TagString: Untagged
@@ -765,12 +766,25 @@ Transform:
   m_GameObject: {fileID: 242360738}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 7, y: 0, z: -0.01899}
+  m_LocalPosition: {x: -28.45, y: 0, z: -0.01899}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &242360743
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 242360738}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7ec1ff9533b094a8e2a32531eca918, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObscuredCheck
+  _isObscured: 0
 --- !u!43 &423733922
 Mesh:
   m_ObjectHideFlags: 0
@@ -974,7 +988,7 @@ Transform:
   m_GameObject: {fileID: 841696908}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.37, y: -3.79, z: 0}
+  m_LocalPosition: {x: -34.08, y: -3.79, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -991,7 +1005,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1312558952389806734, guid: 665f3493795476140aa381f7bfc45ea4, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 500.6169
+      value: 465.1669
       objectReference: {fileID: 0}
     - target: {fileID: 1312558952389806734, guid: 665f3493795476140aa381f7bfc45ea4, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1049,6 +1063,7 @@ GameObject:
   - component: {fileID: 1443863546}
   - component: {fileID: 1443863547}
   - component: {fileID: 1443863548}
+  - component: {fileID: 1443863549}
   m_Layer: 0
   m_Name: triangle
   m_TagString: Evidence
@@ -1065,7 +1080,7 @@ Transform:
   m_GameObject: {fileID: 1443863545}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -3.94056, y: 0.10757001, z: -0.23654}
+  m_LocalPosition: {x: -39.39056, y: 0.10757001, z: -0.23654}
   m_LocalScale: {x: 1.1623108, y: 0.37244, z: 0.37244}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1143,6 +1158,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EvidenceDataContainer
   evidenceData: {fileID: 11400000, guid: afa1d976c78d7194fb0219fdcc70c477, type: 2}
+--- !u!114 &1443863549
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1443863545}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7ec1ff9533b094a8e2a32531eca918, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObscuredCheck
+  _isObscured: 0
 --- !u!1 &1453130868
 GameObject:
   m_ObjectHideFlags: 0
@@ -1154,6 +1182,7 @@ GameObject:
   - component: {fileID: 1453130869}
   - component: {fileID: 1453130870}
   - component: {fileID: 1453130871}
+  - component: {fileID: 1453130872}
   m_Layer: 0
   m_Name: Square
   m_TagString: Evidence
@@ -1170,7 +1199,7 @@ Transform:
   m_GameObject: {fileID: 1453130868}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0.3706595, w: 0.9287688}
-  m_LocalPosition: {x: -2.16056, y: 1.30495, z: -0.23654}
+  m_LocalPosition: {x: -37.61056, y: 1.30495, z: -0.23654}
   m_LocalScale: {x: 0.38128, y: 0.38128, z: 0.38128}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1248,6 +1277,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EvidenceDataContainer
   evidenceData: {fileID: 11400000, guid: 13f80f78dd2235c4b8de23c0ee720a01, type: 2}
+--- !u!114 &1453130872
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1453130868}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7ec1ff9533b094a8e2a32531eca918, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObscuredCheck
+  _isObscured: 0
 --- !u!1 &1951312892
 GameObject:
   m_ObjectHideFlags: 0
@@ -1259,6 +1301,7 @@ GameObject:
   - component: {fileID: 1951312893}
   - component: {fileID: 1951312895}
   - component: {fileID: 1951312894}
+  - component: {fileID: 1951312896}
   m_Layer: 0
   m_Name: triangle (1)
   m_TagString: Evidence
@@ -1275,7 +1318,7 @@ Transform:
   m_GameObject: {fileID: 1951312892}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -7.54056, y: 0.10757001, z: -0.23654}
+  m_LocalPosition: {x: -42.990562, y: 0.10757001, z: -0.23654}
   m_LocalScale: {x: 0.37244, y: 0.37244, z: 0.37244}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1353,6 +1396,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1951312896
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1951312892}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7ec1ff9533b094a8e2a32531eca918, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObscuredCheck
+  _isObscured: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

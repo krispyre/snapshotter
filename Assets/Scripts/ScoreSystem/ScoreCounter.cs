@@ -11,7 +11,9 @@ public class ScoreCounter : MonoBehaviour
     public int buffDuration = 15;
     public float buff = 2f;
     [SerializeField] private GameStates gameStates;
-    [SerializeField] private GameObject streamPanel;
+    [SerializeField] private TextMeshProUGUI score;
+    [SerializeField] private TextMeshProUGUI viewers;
+    [SerializeField] private TextMeshProUGUI scoreNoti;
     private int currentBuffTime;
     private int currentIdleTime;
     private float timerAccumulator = 0;
@@ -35,27 +37,28 @@ public class ScoreCounter : MonoBehaviour
     {
         EvidenceData data = evidenceObj.GetComponent<Evidence>().evidenceData;
         ClearIdleTime();
-        streamPanel.transform.GetChild(2).GetComponent<TextMeshProUGUI>().text = $"{(data.point >= 0 ? "+" : "-")}{Math.Abs(data.point)}";
+        scoreNoti.text = $"{(data.point >= 0 ? "+" : "-")}{Math.Abs(data.point)}";
         if (data.buffed)
         {
             currentBuffTime = buffDuration;
         }
         if (data.point > 0)
         {
-            streamPanel.transform.GetChild(2).GetComponent<TextMeshProUGUI>().color = Color.green;
+            scoreNoti.color = Color.green;
             gameStates.AddScore(gameStates.Stealth * data.point * (currentBuffTime == 0 ? 1 : buff) * GetIdlePenalty());
         }
         else if (data.point < 0)
         {
-            streamPanel.transform.GetChild(2).GetComponent<TextMeshProUGUI>().color = Color.red;
+            scoreNoti.color = Color.red;
             gameStates.AddScore((130 - gameStates.Stealth) * data.point);
         }
         else
         {
-            streamPanel.transform.GetChild(2).GetComponent<TextMeshProUGUI>().color = Color.white;
+            scoreNoti.color = Color.white;
         }
 
-        streamPanel.transform.GetChild(0).GetComponent<TextMeshProUGUI>().text = $"Score: {gameStates.Score}";
+        score.text = $"Score: {gameStates.Score}";
+        print(gameStates.Score);
     }
 
     public void ClearIdleTime()
@@ -77,7 +80,7 @@ public class ScoreCounter : MonoBehaviour
         if (currentBuffTime > 0) { currentBuffTime -= 1; }
         int viewerGain = (int)(gameStates.Score * GetViewerMultiplier() * 0.1f);
         gameStates.AddViewers(UnityEngine.Random.Range(viewerGain / 3, viewerGain));
-        streamPanel.transform.GetChild(1).GetComponent<TextMeshProUGUI>().text = $"Viewers: {gameStates.Viewers}";
+        viewers.text = $"Viewers: {gameStates.Viewers}";
     }
 
     float GetIdlePenalty()
