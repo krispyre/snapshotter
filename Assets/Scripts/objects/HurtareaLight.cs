@@ -20,6 +20,11 @@ public class HurtareaLight : HurtareaDrain
         player = null;
     }
 
+    void Awake()
+    {
+        hurtRate = 1f;
+    }
+
     void OnPlayerObscuredChange(bool isObscured)
     {
         if (isObscured)

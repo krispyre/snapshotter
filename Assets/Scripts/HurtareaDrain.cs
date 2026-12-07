@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class HurtareaDrain : MonoBehaviour
 {
-    [SerializeField, ReadOnlyInspector] protected float hurtRate = 0f; //TODO CHANGE BACK TO 20
+    [SerializeField, ReadOnlyInspector] protected float hurtRate = 0f; //This is different per class
     [SerializeField, ReadOnlyInspector] protected bool playerInside;
     protected StealthPoints stealthPoints;
 
